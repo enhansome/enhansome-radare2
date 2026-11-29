@@ -208,11 +208,11 @@
                 "id": 35610263,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:55:53Z",
-                "open_issues": 38,
+                "last_commit": "2026-11-29T00:02:29Z",
+                "open_issues": 39,
                 "owner": "nowsecure",
                 "repo": "r2frida",
-                "stars": 1458,
+                "stars": 1459,
                 "topics": [
                   "android-security",
                   "dynamic-analysis",
@@ -646,7 +646,7 @@
                 "id": 5411297,
                 "language": "C",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-24T19:20:27Z",
+                "last_commit": "2026-11-29T01:07:09Z",
                 "open_issues": 37,
                 "owner": "radareorg",
                 "repo": "radare2-extras",
@@ -670,7 +670,7 @@
                 "id": 5411297,
                 "language": "C",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-24T19:20:27Z",
+                "last_commit": "2026-11-29T01:07:09Z",
                 "open_issues": 37,
                 "owner": "radareorg",
                 "repo": "radare2-extras",
@@ -1076,7 +1076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:57:42.173Z",
+    "last_updated": "2026-11-29T01:40:24.000Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects, articles and the other materials powered by Radare2",
