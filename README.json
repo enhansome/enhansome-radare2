@@ -208,7 +208,7 @@
                 "id": 35610263,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T19:33:58Z",
+                "last_commit": "2026-11-30T08:54:09Z",
                 "open_issues": 37,
                 "owner": "nowsecure",
                 "repo": "r2frida",
@@ -1076,7 +1076,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:13:25.620Z",
+    "last_updated": "2026-12-01T09:35:39.773Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome projects, articles and the other materials powered by Radare2",
